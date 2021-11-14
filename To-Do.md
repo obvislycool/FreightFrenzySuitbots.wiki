@@ -1,0 +1,9 @@
+-add imu to I2C channel 0 port 0
+-test field centric drive
+-automatic angle correction in teleop?
+-create opencv image recognition with tutorial
+-remount wheels
+-flip duck wheel
+-create active intake
+-mount intake and linear slide
+-print out shipping element with neon color
