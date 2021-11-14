@@ -7,3 +7,4 @@
 7. create active intake
 8. mount intake and linear slide
 9. print out shipping element with neon color
+10. link desktop to this github (delete other repo, get sourcetree, start new android studio project, establish upstream remote)
