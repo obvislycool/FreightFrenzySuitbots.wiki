@@ -1,13 +1,25 @@
-1. add imu to I2C channel 0 port 0
-2. test field centric drive
-3. automatic angle correction in teleop?
-_4. create opencv image recognition with tutorial ip_
-5. remount wheels
-**6. flip duck wheel #**
-_7. create active intake_
-_8. mount intake and linear slide_
-_9. print out shipping element with neon color_
-**10. link desktop to this github (delete other repo, get sourcetree, start new android studio project, establish upstream remote)**
+# Programming
+***
+* add imu to I2C channel 0 port 0
+* fix field centric drive
+* angle correction in teleop with integration
+* implement openCV
+* program active intake
+* program linear slide
 
-_Italics_ = in progress
-**Bold** = complete
+# CAD
+***
+* cad shipping element
+* 3D print shipping element
+* cad robot (reuse 3 year old cad?)
+
+# Building
+***
+* remount wheels
+* create active intake
+* fix linear slide
+* mount linear slide
+* mount active intake
+* tighten screws
+* neaten wiring
+* replace sides with plexiglass
